@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Title Case. Translate per app language; the chip measures the width. -->
+    <string name="report_chip_ready">Report Ready</string>
+    <string name="report_chip_cd">Your report is ready. Open My Reports</string>
+</resources>

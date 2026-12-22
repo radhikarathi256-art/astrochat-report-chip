@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Exported from Figma (Hackfest 2026, Today header) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="22dp" android:height="22dp"
+    android:viewportWidth="22" android:viewportHeight="22">
+    <path android:strokeColor="#1D2939" android:strokeWidth="1.4"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M11.0008 6.59961C8.90078 4.99961 5.90078 4.09961 2.70078 4.09961C2.06078 4.09961 1.55078 4.60961 1.55078 5.24961V16.1296C1.55078 16.7696 2.06078 17.2796 2.70078 17.2796C5.90078 17.2796 8.90078 18.1996 11.0008 19.7796C13.1008 18.1996 16.1008 17.2796 19.3008 17.2796C19.9408 17.2796 20.4508 16.7696 20.4508 16.1296V5.24961C20.4508 4.60961 19.9408 4.09961 19.3008 4.09961C16.1008 4.09961 13.1008 5.01961 11.0008 6.59961Z"/>
+    <path android:strokeColor="#1D2939" android:strokeWidth="1.4"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M11 6.59961V19.7796"/>
+</vector>

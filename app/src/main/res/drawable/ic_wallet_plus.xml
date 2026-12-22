@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Exported from Figma (Hackfest 2026, Today header) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="26dp" android:height="26dp"
+    android:viewportWidth="26" android:viewportHeight="26">
+    <path android:fillColor="#98A2B3" android:fillType="evenOdd"
+        android:pathData="M13 0C20.176 0 26 5.811 26 13C26 20.176 20.176 26 13 26C5.811 26 0 20.176 0 13C0 5.811 5.811 0 13 0ZM13.975 16.9C13.975 17.433 13.533 17.875 13 17.875C12.454 17.875 12.025 17.433 12.025 16.9V13.975H9.1C8.554 13.975 8.125 13.533 8.125 13C8.125 12.454 8.554 12.025 9.1 12.025H12.025V9.1C12.025 8.554 12.454 8.125 13 8.125C13.533 8.125 13.975 8.554 13.975 9.1V12.025H16.9C17.433 12.025 17.875 12.454 17.875 13C17.875 13.533 17.433 13.975 16.9 13.975H13.975V16.9Z"/>
+</vector>
